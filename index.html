@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MGM College Lost & Found Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- Animated Login Page -->
+<section id="login-section" class="section active">
+<div id="campus-bg"></div>
+<div class="login-panel">
+<h1>Welcome to MGM Campus Lost & Found</h1>
+<p>Find or report lost items quickly.</p>
+<input type="email" placeholder="Email" />
+<input type="password" placeholder="Password" />
+<button id="login-btn">Sign In</button>
+<button id="google-login">Google Login</button>
+</div>
+</section>
+  <header class="topbar">
+    <div class="logo-title">
+      <img src="logo.png" alt="College Logo" class="logo">
+      <h1>MGM College of CS & IT – Lost & Found</h1>
+    </div>
+    <nav>
+      <button id="btn-lost">Report Lost Item</button>
+      <button id="btn-found">Report Found Item</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Report Form -->
+    <section class="form-section">
+      <h2>Report Item</h2>
+      <form id="reportForm">
+        <input type="text" id="itemTitle" placeholder="Item Title" required>
+        <textarea id="itemDesc" placeholder="Description"></textarea>
+        <input type="text" id="itemLocation" placeholder="Location where item was lost/found" required>
+        <input type="text" id="contact" placeholder="Your Email or Phone" required>
+        <input type="file" id="itemImage" accept="image/*">
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </section>
+
+    <!-- Reported Items -->
+    <section class="reported-section">
+      <h2>All Reported Items</h2>
+      <div id="reportedList" class="card-grid">
+        <!-- JS will inject cards here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 MGM College Lost & Found</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
